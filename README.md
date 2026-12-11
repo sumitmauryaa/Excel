@@ -4,6 +4,16 @@ This repository contains my personal practice workbooks, MIS dashboards, data mo
 
 ---
 
+## 📸 Project Screenshots
+
+### Interactive Call Center KPI Dashboard
+![Interactive Call Center KPI Dashboard](Dashboard_Screenshort.png)
+
+### Sample Sales Data
+![Sample sales data used for the dashboard](Sample_Data_Screenshort.png)
+
+---
+
 ## 📚 Skills & Concepts I Have Learned
 
 ### **1. Excel Foundations & Data Management**
